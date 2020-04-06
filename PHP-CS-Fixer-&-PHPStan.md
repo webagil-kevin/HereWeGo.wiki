@@ -1,5 +1,7 @@
 ## PHP Coding Standards Fixer
 
+https://github.com/FriendsOfPHP/PHP-CS-Fixer
+
 1. Installation
 
 ```bash
