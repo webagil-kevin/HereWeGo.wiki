@@ -30,10 +30,7 @@ https://github.com/phpstan/phpstan
 1. Installation
 
 ```bash
-composer require --dev phpstan/phpstan-symfony
-composer require --dev phpstan/phpstan-doctrine
-composer require --dev phpstan/phpstan-phpunit
-composer require --dev phpstan/extension-installer
+composer require --dev phpstan/phpstan-symfony phpstan/phpstan-doctrine phpstan/phpstan-phpunit phpstan/extension-installer
 ```
 
 2. Création du fichier de configuration ```phpstan.neon``` à la racine du projet symfony
@@ -50,6 +47,13 @@ parameters:
     - %currentWorkingDirectory%/tests
   excludes_analyse:
     - %currentWorkingDirectory%/src/Migrations
+```
+
+Ajouter la config pour les tests unitaires phpunit:
+
+```yml
+  autoload_files:
+    - bin/.phpunit/phpunit-7.5-0/vendor/autoload.php
 ```
 
 3. Lancer PHPStan pour vérifier notre code métier
