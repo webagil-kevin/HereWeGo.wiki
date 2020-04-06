@@ -1,3 +1,26 @@
+## PHP Coding Standards Fixer
+
+1. Installation
+
+```bash
+composer require --dev friendsofphp/php-cs-fixer
+```
+
+2. Exécuter la correction automatique
+
+Sous Unix
+
+```bash
+vendor/bin/php-cs-fixer fix --using-cache=no --rules=@Symfony src
+```
+
+Sous Windows
+
+```bash
+vendor\bin\php-cs-fixer fix --using-cache=no --rules=@Symfony src
+```
+
+
 ## PHPStan
 
 https://github.com/phpstan/phpstan
